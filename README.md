@@ -23,7 +23,7 @@ docker build -t assinaradar-analytics .
 docker run --rm -p 127.0.0.1:8001:8001 assinaradar-analytics
 ```
 
-Para executar os dois serviços, mantenha este repositório ao lado de `assinaradar-api` e execute `docker compose up --build -d` na raiz da API principal. Não inicie simultaneamente o contêiner isolado e o Compose na mesma porta.
+Para executar os três serviços, mantenha este repositório e `assinaradar-web` ao lado de `assinaradar-api` e execute `docker compose up --build -d` na raiz da API principal. Não inicie simultaneamente o contêiner isolado e o Compose na mesma porta.
 
 ## Contrato
 
